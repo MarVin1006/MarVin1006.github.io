@@ -1,0 +1,8 @@
+debug.log
+
+# Documenti personali e CV: non devono mai finire nel repository pubblico
+assets/docs/
+cv/
+*.pdf
+*.doc
+*.docx
